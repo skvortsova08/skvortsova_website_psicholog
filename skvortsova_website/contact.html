@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты и запись - Елизавета Скворцова</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header container">
+        <nav class="navbar">
+    <a href="index.html" class="site-logo">
+         <i class="fa-solid fa-seedling"></i>
+        <span>Психолог Елизавета</span>
+    </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="faq.html">Вопросы</a></li>
+                <li><a href="contact.html" class="active-link">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-wrapper container">
+        <div class="contact-info">
+            <h2 class="main-title">Запись на консультацию</h2>
+            <p class="subtitle" style="margin-bottom: 30px;">Свяжитесь со мной любым удобным способом, чтобы обсудить ваш запрос и договориться о времени первой сессии.</p>
+
+            <div class="contact-item-info">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Формат: Онлайн (Zoom, Skype, Telegram)</span>
+            </div>
+            <div class="contact-item-info">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Почта: elizaveta.psiholog@email.com</span>
+            </div>
+            <div class="contact-item-info">
+                <i class="fa-brands fa-telegram"></i>
+                <span>Telegram: @elizapsiholog</span>
+            </div>
+             <div class="contact-item-info">
+                <i class="fa-solid fa-phone"></i>
+                <span>Телефон: +7 (987) 846-28-10</span>
+            </div>
+            
+            <h3 style="font-size: 1.5rem; margin-top: 40px; margin-bottom: 20px;">Мой график работы:</h3>
+            <p>Пн-Пт: 10:00 – 19:00 (по МСК)</p>
+
+        </div>
+        
+        <div class="contact-form-block">
+            <h3 style="font-size: 1.8rem; margin-bottom: 20px; text-align: center;">Напишите мне</h3>
+            <form action="#" method="POST">
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Ваш Email или Телефон</label>
+                <input type="text" id="email" name="email" required>
+                
+                <label for="topic">Тема обращения (кратко)</label>
+                <input type="text" id="topic" name="topic" required>
+
+                <label for="message">Ваш вопрос/запрос</label>
+                <textarea id="message" name="message"></textarea>
+                
+                <button type="submit" class="btn-primary">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer container">
+        <div class="footer-contact">
+            <i class="fa-brands fa-telegram"></i>
+            <span>@elizapsiholog</span>
+        </div>
+        <div class="footer-contact">
+            <i class="fa-solid fa-phone"></i>
+            <span>+7 (987) 846-28-10</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
